@@ -1,0 +1,74 @@
+<!-- pagina1.html -->
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Página 1 - Enviar</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2 style="color: red;">Empresa:</h2>
+        <label> Empresa: </label><input type="text" id="empresaInput" style="width: 300px;">
+
+        <label> CNPJ n°: </label><input type="text" id="empresaCNPJInput"><br><br>
+        <label> Rua </label> <input type="text" id="empresaRua" style="width: 300px;">
+        <label> n°: </label>
+        <input type="text" id="numeroEmpresa" style="width: 50px;"><label> Complemento: </label><input type="text"
+            id="CompRuaEmpresa"><br><br><label>
+            Bairro: </label><input type="text" id="empBairro"><label> Cidade: </label><input type="text"
+            id="CidadeEmpres" style="width: 200px;">
+        <label> UF: </label><input type="text" id="ufEmpresa" style="width: 50px;"> <label> CEP: </label> <input
+            type="text" id="cep" style="width: 100px;"><br><br>
+        <hr>
+        <p style="color: red;">Sócio</p>
+        <label>Nome:</label><input type="text" id="nomeRespEmpresa" style="width: 300px;"><label>
+            Endereço:</label><input type="text" id="endResEmp" style="width: 300px;"><br><br>
+        <label>
+            n°:</label><input type="text" id="numEndResp" style="width: 50px;"><label>
+            complemento: </label><input type="text" id="compEndResp" style="width: 200px;">
+        <label>
+            Bairro: </label><input type="text" id="bairrEndResp"><br><br>
+        <label>
+            Cidade: </label><input type="text" id="cidEndResp" style="width: 200px;">
+        <label>
+            UF: </label><input type="text" id="ufEndResp" style="width: 50px;">
+        <label>
+            CPF: </label><input type="text" id="cpfResp" style="width: 100px;">
+        <label>
+            RG: </label><input type="text" id="rgResp" style="width: 100px;"><br><br>
+        <hr>
+        <p style="color: red;">Licitação</p>
+        <label>PL n°/ano:</label><input type="text" id="plNum" style="width: 80px;"><label> Modalidade:</label><input
+            type="text" id="modalidade"> <label> n°</label><input type="text" id="numModalidade" style="width: 50px;">
+        <label>Contrato n°/ano</label><input type="text" id="contNumero" style="width: 70px;"><br><br><label> Prazo:
+        </label><input type="text" id="prazoContrato" style="width: 50px;"><label> Data início: </label><input
+            type="text" id="dataInicio" style="width: 100px;"><br><br><label> Dotação: </label><input type="text"
+            id="dotacao"><label> Data Atual: </label><input type="text" id="dataAtual"><br><br>
+        <textarea id="meuTextArea" rows="4" cols="50"></textarea>
+        <br>
+        <button onclick="salvarEIrParaPagina2()">Enviar para Página 2</button>
+
+        <!--<script>
+        function salvarEIrParaPagina2() {
+            // 1. Pegar o texto do textarea
+            var textoObjeto = document.getElementById("meuTextArea").value;
+            // 1. Pegar o texto do input empresa
+            var textoEmpresa = document.getElementById("empresaInput").value;
+
+            // 2. Salvar no localStorage texto objeto
+            localStorage.setItem("textoSalvo", textoObjeto);
+            // 2. Salvar no localStorage texto empresa
+            localStorage.setItem("TextoEmpresa", textoEmpresa);
+
+            // 3. Ir para a próxima página
+            window.location.href = "indextTest.html";
+        }
+    </script>-->
+    </div>
+    <script src="teste.js"></script>
+</body>
+
+</html>

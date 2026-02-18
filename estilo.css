@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+    color: #333;
+    text-align: justify;
+    font-size: 16px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    border: 1px solid #ccc;
+    /*box-sizing: border-box;
+    border: 2px solid black;
+    width: 100%;*/
+    padding: 20px;
+
+
+}
+
+h1 {
+    text-align: center;
+    font-size: 16px;
+}
+
+h2 {
+    font-size: 16px;
+    text-align: justify;
+}
+
+.introducao-50 {
+    float: right;
+    width: 50%;
+
+
+}
+
+.section {
+    padding-top: 200px;
+}
+
+p {
+    text-indent: 40px;
+}
+
+.assinate {
+    /*float: left;*/
+    width: 50%;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.timble {
+    width: 20%;
+}
+
+.textoTimble {
+    float: right;
+    padding-top: 0%;
+    /* teste fixed*/
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+
+}
+
+@media print {}
